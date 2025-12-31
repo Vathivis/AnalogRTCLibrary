@@ -138,6 +138,7 @@ DIN_SLEEP_ENTRY_ENABLE                  LITERAL1
 DIN_DEBOUNCE_DISABLE                    LITERAL1
 DIN_DEBOUNCE_ENABLE                     LITERAL1
 INTERRUPT                               LITERAL1
+CLOCK_OUTPUT_INTERRUPT					LITERAL1
 CLOCK_OUTPUT                            LITERAL1
 BY_READING                              LITERAL1
 AFTER_10MS                              LITERAL1

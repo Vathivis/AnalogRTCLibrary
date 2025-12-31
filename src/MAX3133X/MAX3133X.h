@@ -321,7 +321,10 @@ public:
      *  - Description   : CLKOUT enable
      */
     typedef enum{
-        INTERRUPT,
+        CLOCK_OUTPUT_INTERRUPT = 0,
+        #if !defined(INTERRUPT)
+            INTERRUPT = CLOCK_OUTPUT_INTERRUPT,
+        #endif
         CLOCK_OUTPUT
     }enclko_t;
 
